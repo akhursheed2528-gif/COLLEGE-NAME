@@ -1,0 +1,6 @@
+{
+  "name": "DAR UL ILM College Management System",
+  "description": "Complete College Management System for DAR UL ILM College covering Pre-9th to 12th, admissions, fees in PKR, attendance, timetable, exams, result cards, and finance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
